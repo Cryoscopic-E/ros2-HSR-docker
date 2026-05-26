@@ -1,0 +1,93 @@
+repositories:
+  hsrb_controllers:
+    type: git
+    url: https://github.com/hsr-project/hsrb_controllers.git
+    version: humble
+  hsrb_common:
+    type: git
+    url: https://github.com/hsr-project/hsrb_common.git
+    version: humble
+  hsrb_drivers:
+    type: git
+    url: https://github.com/hsr-project/hsrb_drivers.git
+    version: humble
+  hsrb_launch:
+    type: git
+    url: https://github.com/hsr-project/hsrb_launch.git
+    version: humble
+  hsrb_manipulation:
+    type: git
+    url: https://github.com/hsr-project/hsrb_manipulation.git
+    version: humble
+  hsrb_moveit:
+    type: git
+    url: https://github.com/hsr-project/hsrb_moveit.git
+    version: humble
+  hsrb_rosnav:
+    type: git
+    url: https://github.com/hsr-project/hsrb_rosnav.git
+    version: humble
+  hsrb_simulator:
+    type: git
+    url: https://github.com/hsr-project/hsrb_simulator.git
+    version: humble
+  hsr_common:
+    type: git
+    url: https://github.com/hsr-project/hsr_common.git
+    version: humble
+  hsrb_teleop:
+    type: git
+    url: https://github.com/hsr-project/hsrb_teleop.git
+    version: humble
+  tmc_gazebo:
+    type: git
+    url: https://github.com/hsr-project/tmc_gazebo.git
+    version: humble
+  tmc_teleop:
+    type: git
+    url: https://github.com/hsr-project/tmc_teleop.git
+    version: humble
+  tmc_common:
+    type: git
+    url: https://github.com/hsr-project/tmc_common.git
+    version: humble
+  tmc_common_msgs:
+    type: git
+    url: https://github.com/hsr-project/tmc_common_msgs.git
+    version: humble
+  tmc_drivers:
+    type: git
+    url: https://github.com/hsr-project/tmc_drivers.git
+    version: humble
+  tmc_database:
+    type: git
+    url: https://github.com/hsr-project/tmc_database.git
+    version: humble
+  tmc_manipulation:
+    type: git
+    url: https://github.com/hsr-project/tmc_manipulation.git
+    version: humble
+  tmc_manipulation_base:
+    type: git
+    url: https://github.com/hsr-project/tmc_manipulation_base.git
+    version: humble
+  tmc_manipulation_planner:
+    type: git
+    url: https://github.com/hsr-project/tmc_manipulation_planner.git
+    version: humble
+  tmc_point_cloud:
+    type: git
+    url: https://github.com/hsr-project/tmc_point_cloud.git
+    version: humble
+  tmc_realtime_control:
+    type: git
+    url: https://github.com/hsr-project/tmc_realtime_control.git
+    version: humble
+  tmc_voice:
+    type: git
+    url: https://github.com/hsr-project/tmc_voice.git
+    version: humble
+  tmc_navigation:
+    type: git
+    url: https://github.com/hsr-project/tmc_navigation.git
+    version: humble

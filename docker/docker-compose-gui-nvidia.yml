@@ -1,0 +1,11 @@
+services:
+  hsr_humble_docker:
+    extends:
+      file: docker-compose-gui.yml
+      service: hsr_humble_docker
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=all
+    runtime: nvidia
+
+
