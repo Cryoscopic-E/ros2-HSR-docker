@@ -1,15 +1,15 @@
 services:
   hsr_humble_docker:
-    image: docker-hsr_humble_docker:latest
-    # build:
-    #   context: ..
-    #   dockerfile: docker/Dockerfile
-    #   target: dev
-      # args:
-      #   - AMENT_WORKSPACE_DIR=${AMENT_WORKSPACE_DIR}
-      #   - USERNAME=${USERNAME:-developer}
-      #   - UID=${UID}
-      #   - GID=${GID}
+    #image: docker-hsr_humble_docker:latest
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: dev
+      args:
+        - AMENT_WORKSPACE_DIR=${AMENT_WORKSPACE_DIR}
+        - USERNAME=${USERNAME:-developer}
+        - UID=${UID}
+        - GID=${GID}
     container_name: hsr_humble_docker
     environment:
       - ROS_DOMAIN_ID=${ROS_DOMAIN_ID}

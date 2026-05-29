@@ -1,2 +1,5 @@
 src/*
 !src/.repos
+!src/init_ws.sh
+
+
